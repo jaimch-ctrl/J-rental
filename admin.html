@@ -123,7 +123,7 @@ function card(o){
   kv(c,'預約金',money(o.prepay));kv(c,'取機應付',money(o.dueAtPickup));
   if(o.status==='待匯款')kv(c,'匯款期限',o.deadline);
   if(o.last5)kv(c,'匯款後五碼',o.last5);
-  if(o.refCode)kv(c,'介紹碼',o.refCode);
+  if(o.refCode)kv(c,'介紹碼/優惠碼',o.refCode);
   if(o.unit)kv(c,'序號／編號',o.unit);
   if(o.extendFee)kv(c,'加租費',money(o.extendFee));
   if(o.status==='已歸還'){kv(c,'實際歸還',o.returnedAt);kv(c,'逾時費',money(o.lateFee));kv(c,'其他費用',money(o.otherFee));kv(c,'押金退還',money(o.depositBack));if(o.shortfall)kv(c,'應另收',money(o.shortfall))}
